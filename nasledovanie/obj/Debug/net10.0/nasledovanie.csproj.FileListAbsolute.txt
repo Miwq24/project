@@ -1,0 +1,14 @@
+D:\download\vs\coding\ClassStruct\nasledovanie\bin\Debug\net10.0\nasledovanie.exe
+D:\download\vs\coding\ClassStruct\nasledovanie\bin\Debug\net10.0\nasledovanie.deps.json
+D:\download\vs\coding\ClassStruct\nasledovanie\bin\Debug\net10.0\nasledovanie.runtimeconfig.json
+D:\download\vs\coding\ClassStruct\nasledovanie\bin\Debug\net10.0\nasledovanie.dll
+D:\download\vs\coding\ClassStruct\nasledovanie\bin\Debug\net10.0\nasledovanie.pdb
+D:\download\vs\coding\ClassStruct\nasledovanie\obj\Debug\net10.0\nasledovanie.GeneratedMSBuildEditorConfig.editorconfig
+D:\download\vs\coding\ClassStruct\nasledovanie\obj\Debug\net10.0\nasledovanie.AssemblyInfoInputs.cache
+D:\download\vs\coding\ClassStruct\nasledovanie\obj\Debug\net10.0\nasledovanie.AssemblyInfo.cs
+D:\download\vs\coding\ClassStruct\nasledovanie\obj\Debug\net10.0\nasledovanie.csproj.CoreCompileInputs.cache
+D:\download\vs\coding\ClassStruct\nasledovanie\obj\Debug\net10.0\nasledovanie.dll
+D:\download\vs\coding\ClassStruct\nasledovanie\obj\Debug\net10.0\refint\nasledovanie.dll
+D:\download\vs\coding\ClassStruct\nasledovanie\obj\Debug\net10.0\nasledovanie.pdb
+D:\download\vs\coding\ClassStruct\nasledovanie\obj\Debug\net10.0\nasledovanie.genruntimeconfig.cache
+D:\download\vs\coding\ClassStruct\nasledovanie\obj\Debug\net10.0\ref\nasledovanie.dll

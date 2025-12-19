@@ -1,0 +1,14 @@
+D:\download\vs\coding\ClassStruct\peregruz\bin\Debug\net10.0\peregruz.exe
+D:\download\vs\coding\ClassStruct\peregruz\bin\Debug\net10.0\peregruz.deps.json
+D:\download\vs\coding\ClassStruct\peregruz\bin\Debug\net10.0\peregruz.runtimeconfig.json
+D:\download\vs\coding\ClassStruct\peregruz\bin\Debug\net10.0\peregruz.dll
+D:\download\vs\coding\ClassStruct\peregruz\bin\Debug\net10.0\peregruz.pdb
+D:\download\vs\coding\ClassStruct\peregruz\obj\Debug\net10.0\peregruz.GeneratedMSBuildEditorConfig.editorconfig
+D:\download\vs\coding\ClassStruct\peregruz\obj\Debug\net10.0\peregruz.AssemblyInfoInputs.cache
+D:\download\vs\coding\ClassStruct\peregruz\obj\Debug\net10.0\peregruz.AssemblyInfo.cs
+D:\download\vs\coding\ClassStruct\peregruz\obj\Debug\net10.0\peregruz.csproj.CoreCompileInputs.cache
+D:\download\vs\coding\ClassStruct\peregruz\obj\Debug\net10.0\peregruz.dll
+D:\download\vs\coding\ClassStruct\peregruz\obj\Debug\net10.0\refint\peregruz.dll
+D:\download\vs\coding\ClassStruct\peregruz\obj\Debug\net10.0\peregruz.pdb
+D:\download\vs\coding\ClassStruct\peregruz\obj\Debug\net10.0\peregruz.genruntimeconfig.cache
+D:\download\vs\coding\ClassStruct\peregruz\obj\Debug\net10.0\ref\peregruz.dll

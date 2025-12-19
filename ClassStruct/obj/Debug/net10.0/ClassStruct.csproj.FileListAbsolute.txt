@@ -1,0 +1,14 @@
+D:\download\vs\coding\ClassStruct\ClassStruct\bin\Debug\net10.0\ClassStruct.exe
+D:\download\vs\coding\ClassStruct\ClassStruct\bin\Debug\net10.0\ClassStruct.deps.json
+D:\download\vs\coding\ClassStruct\ClassStruct\bin\Debug\net10.0\ClassStruct.runtimeconfig.json
+D:\download\vs\coding\ClassStruct\ClassStruct\bin\Debug\net10.0\ClassStruct.dll
+D:\download\vs\coding\ClassStruct\ClassStruct\bin\Debug\net10.0\ClassStruct.pdb
+D:\download\vs\coding\ClassStruct\ClassStruct\obj\Debug\net10.0\ClassStruct.GeneratedMSBuildEditorConfig.editorconfig
+D:\download\vs\coding\ClassStruct\ClassStruct\obj\Debug\net10.0\ClassStruct.AssemblyInfoInputs.cache
+D:\download\vs\coding\ClassStruct\ClassStruct\obj\Debug\net10.0\ClassStruct.AssemblyInfo.cs
+D:\download\vs\coding\ClassStruct\ClassStruct\obj\Debug\net10.0\ClassStruct.csproj.CoreCompileInputs.cache
+D:\download\vs\coding\ClassStruct\ClassStruct\obj\Debug\net10.0\ClassStruct.dll
+D:\download\vs\coding\ClassStruct\ClassStruct\obj\Debug\net10.0\refint\ClassStruct.dll
+D:\download\vs\coding\ClassStruct\ClassStruct\obj\Debug\net10.0\ClassStruct.pdb
+D:\download\vs\coding\ClassStruct\ClassStruct\obj\Debug\net10.0\ClassStruct.genruntimeconfig.cache
+D:\download\vs\coding\ClassStruct\ClassStruct\obj\Debug\net10.0\ref\ClassStruct.dll

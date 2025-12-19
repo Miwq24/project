@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ClassStruct/ClassStruct.csproj" />
+  <Project Path="collections/collections.csproj" Id="d5b8c136-cf3f-4e5f-ae08-f97edbe768e7" />
+  <Project Path="nasledovanie/nasledovanie.csproj" Id="8b3fa08a-d1e8-414a-8f21-ce510b0688f9" />
+  <Project Path="peregruz/peregruz.csproj" Id="8041d634-099b-4bec-8e61-1a08b3dafdd1" />
+  <Project Path="switch/switch.csproj" Id="ddc7a57b-0a96-40b6-9826-a268d25fe6cb" />
+</Solution>

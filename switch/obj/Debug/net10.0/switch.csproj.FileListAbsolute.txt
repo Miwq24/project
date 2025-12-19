@@ -1,0 +1,14 @@
+D:\download\vs\coding\ClassStruct\switch\bin\Debug\net10.0\switch.exe
+D:\download\vs\coding\ClassStruct\switch\bin\Debug\net10.0\switch.deps.json
+D:\download\vs\coding\ClassStruct\switch\bin\Debug\net10.0\switch.runtimeconfig.json
+D:\download\vs\coding\ClassStruct\switch\bin\Debug\net10.0\switch.dll
+D:\download\vs\coding\ClassStruct\switch\bin\Debug\net10.0\switch.pdb
+D:\download\vs\coding\ClassStruct\switch\obj\Debug\net10.0\switch.GeneratedMSBuildEditorConfig.editorconfig
+D:\download\vs\coding\ClassStruct\switch\obj\Debug\net10.0\switch.AssemblyInfoInputs.cache
+D:\download\vs\coding\ClassStruct\switch\obj\Debug\net10.0\switch.AssemblyInfo.cs
+D:\download\vs\coding\ClassStruct\switch\obj\Debug\net10.0\switch.csproj.CoreCompileInputs.cache
+D:\download\vs\coding\ClassStruct\switch\obj\Debug\net10.0\switch.dll
+D:\download\vs\coding\ClassStruct\switch\obj\Debug\net10.0\refint\switch.dll
+D:\download\vs\coding\ClassStruct\switch\obj\Debug\net10.0\switch.pdb
+D:\download\vs\coding\ClassStruct\switch\obj\Debug\net10.0\switch.genruntimeconfig.cache
+D:\download\vs\coding\ClassStruct\switch\obj\Debug\net10.0\ref\switch.dll
