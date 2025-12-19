@@ -1,0 +1,14 @@
+D:\download\vs\coding\Chapter1.1\Variables\obj\Debug\net10.0\Variables.GeneratedMSBuildEditorConfig.editorconfig
+D:\download\vs\coding\Chapter1.1\Variables\obj\Debug\net10.0\Variables.AssemblyInfoInputs.cache
+D:\download\vs\coding\Chapter1.1\Variables\obj\Debug\net10.0\Variables.AssemblyInfo.cs
+D:\download\vs\coding\Chapter1.1\Variables\obj\Debug\net10.0\Variables.csproj.CoreCompileInputs.cache
+D:\download\vs\coding\Chapter1.1\Variables\bin\Debug\net10.0\Variables.exe
+D:\download\vs\coding\Chapter1.1\Variables\bin\Debug\net10.0\Variables.deps.json
+D:\download\vs\coding\Chapter1.1\Variables\bin\Debug\net10.0\Variables.runtimeconfig.json
+D:\download\vs\coding\Chapter1.1\Variables\bin\Debug\net10.0\Variables.dll
+D:\download\vs\coding\Chapter1.1\Variables\bin\Debug\net10.0\Variables.pdb
+D:\download\vs\coding\Chapter1.1\Variables\obj\Debug\net10.0\Variables.dll
+D:\download\vs\coding\Chapter1.1\Variables\obj\Debug\net10.0\refint\Variables.dll
+D:\download\vs\coding\Chapter1.1\Variables\obj\Debug\net10.0\Variables.pdb
+D:\download\vs\coding\Chapter1.1\Variables\obj\Debug\net10.0\Variables.genruntimeconfig.cache
+D:\download\vs\coding\Chapter1.1\Variables\obj\Debug\net10.0\ref\Variables.dll

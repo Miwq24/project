@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Arguments/Arguments.csproj" Id="e98689e4-9457-4890-9a5e-c8785e5fa57c" />
+  <Project Path="Chapter1.1/Chapter1.1.csproj" />
+  <Project Path="Exercise03/Exercise03.csproj" Id="91cfff85-78f8-4a0e-8db6-240a021d1d71" />
+  <Project Path="formatting/formatting.csproj" Id="f05366de-1f74-42d5-88e5-d5ade608b7bf" />
+  <Project Path="Numbers/Numbers.csproj" Id="59676be7-0cef-4afa-9d9e-3aba2b05a483" />
+  <Project Path="Variables/Variables.csproj" Id="1f1aa4b1-af16-4456-a564-859e340518d0" />
+</Solution>
